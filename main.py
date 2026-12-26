@@ -26,7 +26,7 @@ def validate(text):
     return text
 
 OUTPUT_FILE = "/output/entry.txt"
-FALLBACK_FILE = "output/entry.txt"
+FALLBACK_FILE = os.path.join(os.path.dirname(__file__), "output", "entry.txt")
 
 
 def main():
